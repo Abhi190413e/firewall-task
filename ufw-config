@@ -1,0 +1,20 @@
+sudo apt-get update
+sudo apt install ufw
+systemctl status ufw
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw enable
+sudo ufw status
+sudo ufw app list
+sudo ufw status verbose
+sudo ufw status numbered
+sudo ufw deny 137/tcp
+sudo ufw deny telnet
+sudo ufw delete 2
+sydo ufw allow/deny from <ip>
+sudo ufw aloo/deny 1:100/tcp
+sudo ufw allow from <ip0/24>
+sudo ufw allow from <ip> for any port 22 proto tcp
+sudo ufw logging on
+
+
